@@ -1,3 +1,3 @@
 Welcome to the Documentation wiki!
 
-[Deployement](https://github.com/Melomania-be/documentation/wiki/Deployement)
+[Deployement](https://github.com/Melomania-be/documentation/wiki/Deployements)
