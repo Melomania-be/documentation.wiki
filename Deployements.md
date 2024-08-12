@@ -51,16 +51,13 @@ For the back the folder these files are all located in `build/uploads` :
 - `mkdir tmp`
 - `cp ~/prod/back/build/uploads/* ~/prod/tmp -r`
 
-Once that is done you can now erase the old version of the app and to copy the new one in with the saved files : 
+Once that is done you can now erase the old version of the app and to copy the new one in : 
 - `rm -r ~/prod/back/*`
 - `cp ~/repositories/back/* ~/prod/back -r`
-- `mkdir -p ~/prod/back/build/uploads`
-- `cp ~/prod/tmp/* ~/prod/back/build/uploads -r`
-- `rm -r ~/prod/tmp`
 
-You can now do something similar for the front folder, for now there isn't any file to save on this part.
+You can now do something similar for the front folder, for now there isn't any file to save on this there.
 
-## Install dependencies
+## Install dependencies and build
 
 You now need to find the cpanel tool named `Setup Node.js App`
 
@@ -73,8 +70,14 @@ For each app on `melomania.be` :
 - click on `run npm install` (the app must be stopped)
 - copy the link to the virtual environment at the top of the page
 - past the link in your ssh console
-- now run `npm run build` and follow the instructions except for the server startup (`node index.js` or similar) 
+- now run `npm run build` and follow the instructions except for the server startup (`node index.js` or similar)
 
+## Restore saved files
+
+For back : 
+- `mkdir -p ~/prod/back/build/uploads`
+- `cp ~/prod/tmp/* ~/prod/back/build/uploads -r`
+- `rm -r ~/prod/tmp`
 
 # Case of a modification in the database
 
