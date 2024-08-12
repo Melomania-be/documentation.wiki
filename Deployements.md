@@ -17,7 +17,7 @@ You now need to find the cpanel tool named `Setup Node.js App`
 
 ![setup node app](https://github.com/Melomania-be/documentation/blob/main/imagessetup_node_app.png?raw=true)
 
-For each app in the mode `Development` : 
+For each app on `ciro3903.odns.fr` : 
 - Go in Edit the application
 - The app must be automatically stopped, if not got back to [pull-the-repository](https://github.com/Melomania-be/documentation/wiki/Deployement#pull-the-repository)
 - If there are new environment variables add them
@@ -66,7 +66,7 @@ You now need to find the cpanel tool named `Setup Node.js App`
 
 ![setup node app](https://github.com/Melomania-be/documentation/blob/main/imagessetup_node_app.png?raw=true)
 
-For each app in the mode `Development` : 
+For each app on `melomania.be` : 
 - Go in Edit the application
 - Stop the app
 - If there are new environment variables add them
