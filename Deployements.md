@@ -74,3 +74,10 @@ For each app in the mode `Development` :
 - copy the link to the virtual environment at the top of the page
 - past the link in your ssh console
 - now run `npm run build` and follow the instructions except for the server startup (`node index.js` or similar) 
+
+
+# Case of a modification in the database
+
+If the database is modified, You can apply the changes by running `node ace migration:run` in the back folder via ssh using the back virtual environment. 
+
+In case the data being modified by the new database. It is highly recommended to test this command on your computer with a similar setup to see the interaction with the data. In case you do not keep the data, you need to created custom script to transfer the data from your old database to your new one. 
