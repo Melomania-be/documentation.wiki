@@ -55,7 +55,9 @@ Once that is done you can now erase the old version of the app and to copy the n
 - `rm -r ~/prod/back/*`
 - `cp ~/repositories/back/* ~/prod/back -r`
 
-You can now do something similar for the front folder, for now there isn't any file to save on this there.
+You can now do something similar for the front folder, for now there isn't any file to save on there : 
+- `rm -r ~/prod/front/*`
+- `cp ~/repositories/front/* ~/prod/front -r`
 
 ## Install dependencies and build
 
