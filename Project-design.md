@@ -22,4 +22,6 @@ And you will see the requests that were sent to the back.
 
 To see if a mail was sent you can go to `Track delivery` and verify if it was really sent.
 
-# 
+## Startup
+
+After intalling dependencies just run `npm run dev` on back and front and it should work. Verify that you filled the .env files with what is needed. Verify that you started and connected the database.
