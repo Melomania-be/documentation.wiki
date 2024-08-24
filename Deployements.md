@@ -23,7 +23,7 @@ For each app on `ciro3903.odns.fr` :
 - If there are new environment variables add them
 - click on `run npm install` (the app must be stopped)
 - copy the link to the virtual environment at the top of the page
-- connect via ssh to the server
+- [connect via ssh}(https://github.com/Melomania-be/documentation/wiki/SSH-connection) to the server
 - past the link
 - now run `npm run build` and follow the instructions except for the server startup (`node index.js` or similar) 
 
@@ -43,7 +43,7 @@ The repositories are now pulled
 
 ## Copy code to the prod folder
 
-Connect via ssh to the server
+[Connect via ssh}(https://github.com/Melomania-be/documentation/wiki/SSH-connection) to the server
 
 For each folder in `~/prod` (`ls ~/prod`) copy the important files that needs to be persistent between versions to a safe location.
 For the back the folder these files are all located in `build/uploads` :
