@@ -83,6 +83,6 @@ For back :
 
 # Case of a modification in the database
 
-If the database is modified, You can apply the changes by running `node ace migration:run` in the back folder via ssh using the back virtual environment. 
+If the database is modified, You can apply the changes by running `npm run migrate-prod` & `npm run seed-prod` in the back folder after the build step via ssh using the back virtual environment. 
 
 In case the data being modified by the new database. It is highly recommended to test this command on your computer with a similar setup to see the interaction with the data. In case you do not keep the data, you need to created custom script to transfer the data from your old database to your new one. 
