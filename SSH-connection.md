@@ -5,7 +5,7 @@ The first step you need to verify is that you IP address is whitelisted on cpane
 To do so you can go to `Autorisation SSH` in cpanel.
 
 You then see the list of the autorized ip, to autorize your own clique on `Ajouter une autorisation`
-<img width="2250" height="1101" alt="image" src="https://github.com/user-attachments/assets/49fe79bb-a75e-4589-9ed8-ad15583d5b00" />
+<img alt="image" src="https://github.com/user-attachments/assets/49fe79bb-a75e-4589-9ed8-ad15583d5b00" />
 
 # Connect via ssh to your server
 
