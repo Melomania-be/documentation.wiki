@@ -43,7 +43,7 @@ The repositories are now pulled
 
 ## Copy code to the prod folder
 
-[Connect via ssh}(https://github.com/Melomania-be/documentation/wiki/SSH-connection) to the server
+[Connect via ssh](https://github.com/Melomania-be/documentation/wiki/SSH-connection) to the server
 
 For each folder in `~/prod` (`ls ~/prod`) copy the important files that needs to be persistent between versions to a safe location.
 For the back the folder these files are all located in `build/uploads` :
