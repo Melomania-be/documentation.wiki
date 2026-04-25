@@ -7,7 +7,7 @@ Look for the cpanel tool named `git version control`. This tool allows you to ma
 
 For each repository : 
 - Go in Manage > Pull or Deploy
-- Click on `Update from remote` and then on `Deploy HEAD commit`
+- Click on `Update from remote`
 
 The repositories are now pulled and the new code is in app/back and app/front
 
@@ -19,7 +19,7 @@ You now need to find the cpanel tool named `Setup Node.js App`
 
 For each app on `ciro3903.odns.fr` : 
 - Go in Edit the application
-- The app must be automatically stopped, if not got back to [pull-the-repository](https://github.com/Melomania-be/documentation/wiki/Deployement#pull-the-repository)
+- The app must be stopped
 - If there are new environment variables add them
 - click on `run npm install` (the app must be stopped)
 - copy the link to the virtual environment at the top of the page
